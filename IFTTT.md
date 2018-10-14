@@ -21,7 +21,7 @@
 
 12. Open the Flex TV UI, click the button under "Click to copy IFTTT URL:".  The URL should be copied to your clipboard, and look something like this:
 
-       http://{YOUR_SERVER_ADDRESS}/Phlex/api.php?**say**&apiToken=asdfaksdfjasae670a877d1a1e5931f5cbf326c&command={{TextField}}
+       http://{YOUR_SERVER_ADDRESS}/FlexTV/api.php?**say**&apiToken=asdfaksdfjasae670a877d1a1e5931f5cbf326c&command={{TextField}}
 
 12a. If you want to create multiple shortcuts for different actions (play, fetch), you can append that word to the "&command" parameter, and use it as the trigger in your recipe. So, for "play", you would make it 'when I say' - 'play $', and then the URL param would be &command=play+{{TextField}} to download, you could use command=download+{{TextField}}, etc. 
 

@@ -23,4 +23,4 @@ Direct devices are *most* FULL Plex clients...like the Windows App, Android App,
 Indirect devices are those that aren't necessarily the full Plex app. This is for devices like smart TV's, Rokus, etc.
 
 ### Broadcast
-When checked, and the device is listed as a "cast" device, Phlex will attempt to send TTS notifications to this device if enabled.
+When checked, and the device is listed as a "cast" device, Flex TV will attempt to send TTS notifications to this device if enabled.

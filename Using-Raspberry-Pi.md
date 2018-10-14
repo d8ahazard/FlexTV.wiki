@@ -26,22 +26,22 @@
 
 5.  Create a phlex directory
 
-        sudo mkdir /var/www/html/Phlex/
+        sudo mkdir /var/www/html/FlexTV/
         
-6.  Clone Phlex
+6.  Clone Flex TV
 
-        sudo git clone https://github.com/d8ahazard/Phlex.git /var/www/html/Phlex
+        sudo git clone https://github.com/d8ahazard/FlexTV.git /var/www/html/FlexTV
         
 
-7. Change ownership of Phlex folder to www-data
+7. Change ownership of Flex TV folder to www-data
 
-        sudo chown -R www-data /var/www/html/Phlex/
+        sudo chown -R www-data /var/www/html/FlexTV/
 
 8. Add writeable folders to `/etc/php/7.0/apache2/php.ini`
 
    Add this line to the file, near the guidance notes for open_basedir :
 
-        open_basedir = /var/www/html/Phlex/
+        open_basedir = /var/www/html/FlexTV/
 
 9. Edit php.ini for Dynamic Extensions.  Add lines:
 

@@ -1,6 +1,6 @@
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=FZBlNwBocAc
 " target="_blank"><img src="http://img.youtube.com/vi/FZBlNwBocAc/0.jpg"
-alt="Phlex Demo #2" width="480" height="360" border="10" /></a>
+alt="Flex TV Demo #2" width="480" height="360" border="10" /></a>
 
 <a href="http://imgur.com/kzIOZ8s"><img src="http://i.imgur.com/kzIOZ8s.png" title="source: imgur.com" /></a>
 

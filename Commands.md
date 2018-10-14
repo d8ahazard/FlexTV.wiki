@@ -5,7 +5,7 @@ Below is my best attempt at recording what it can do, and some of the possible w
 ***
 ## General Usage
 
-To get your Google Home device to talk to Flex, you need to ask your Google assistant to talk to Phlex. 
+To get your Google Home device to talk to Flex, you need to ask your Google assistant to talk to Flex TV. 
 
 **Starting Flex TV:**  
 "Okay Google, talk to Flex TV"  

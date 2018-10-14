@@ -4,4 +4,4 @@ However, because it shares the same codebase as the web-only version, enabling M
 
 If you'd like to tell Flex TV to use a database, simply open the file named "db.conf.sample.php" within the /php directory of Flex TV. Fill our the username and password you set for MySQL, and choose a DB name.
 
-Finally, rename the file to "db.conf.php". Reload the web page for Phlex, and as long as the credentials you've provided are correct, Flex TV will automatically create the database you filled in for 'dbname', as well as the necessary tables and default values.
+Finally, rename the file to "db.conf.php". Reload the web page for Flex TV, and as long as the credentials you've provided are correct, Flex TV will automatically create the database you filled in for 'dbname', as well as the necessary tables and default values.

@@ -1,6 +1,6 @@
 ### Webhook Notifications
 
-The Fetchers section is rather straightforward. At the very top, you have a button that allows you to copy a webhook URL, which can be used to send messages *to* Phlex, which can then be played over a designated cast device using the broadcast feature.
+The Fetchers section is rather straightforward. At the very top, you have a button that allows you to copy a webhook URL, which can be used to send messages *to* Flex TV, which can then be played over a designated cast device using the broadcast feature.
 
 For CouchPotato, this is located under Settings > Notifications > Webhook. Simply paste the URL and click "Save".
 
