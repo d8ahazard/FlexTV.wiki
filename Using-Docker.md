@@ -1,3 +1,6 @@
+FlexTV is available on Docker Hub:
+
+https://cloud.docker.com/repository/docker/digitalhigh/flextv
 
 The architectures supported by this image are:
 | Architecture | Tag |
